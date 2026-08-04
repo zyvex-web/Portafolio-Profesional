@@ -1,8 +1,9 @@
 /* CONTENIDO DE LA DEMO — edita solo este archivo (textos, colores, imágenes). */
 window.DEMO = {
   marca: {
-    nombre: "Mara Ruiz", eslogan: "Fotografía & Dirección de Arte", whatsapp: "51999111222",
+    nombre: "Mara Ruiz", eslogan: "Fotografía & Dirección de Arte", whatsapp: "51999111222", email: "hola@mararuiz.com",
     ctaNav: { texto: "Contáctame", destino: "contacto" },
+    redes: { instagram: "https://instagram.com/", facebook: "https://facebook.com/", tiktok: "https://tiktok.com/", x: "https://x.com/" },
     colores: { primario: "#8a7cff", secundario: "#c56bff", acento: "#6be7ff", fondo: "#0f0d1a", superficie: "#1a1730", texto: "#f3f1ff", textoSuave: "#b6b0d6" }
   },
   secciones: [
@@ -37,6 +38,9 @@ window.DEMO = {
         { q: "¿Cuánto tarda la entrega?", a: "Entre 7 y 14 días según el proyecto. Casos urgentes se pueden coordinar." },
         { q: "¿Incluye edición?", a: "Sí, todos los paquetes incluyen selección y retoque profesional de las mejores tomas." }
       ] },
+    { tipo: "form", id: "contacto", menu: "Contacto", etiqueta: "Contacto", titulo: "Trabajemos juntos",
+      infoTitulo: "Cuéntame tu proyecto", infoTexto: "Escríbeme y coordinamos una sesión a tu medida. Respondo en menos de 24h.",
+      boton: "Enviar mensaje" },
     { tipo: "cta", titulo: "¿Creamos algo juntos?", texto: "Cuéntame tu idea y la convertimos en imágenes memorables.", boton: "Escríbeme por WhatsApp", wa: "Hola Mara! Vi tu portafolio y quiero cotizar una sesión 📸" }
   ]
 };
